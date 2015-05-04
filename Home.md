@@ -56,6 +56,4 @@ Author: Pierre Thibault (pierre.thibault1 -at- gmail.com)
 
 License: MIT
 
-Since: 2011-05-21
-
 Project page: [neo-web2py2eclipse](https://github.com/Pierre-Thibault/neo-web2py2eclipse/)
